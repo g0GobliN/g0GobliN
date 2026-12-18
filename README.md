@@ -2,7 +2,7 @@
 
 Hi, I'm Vishal. I build small tools for my own work, and when one of them turns out to be useful I put it up here: SUTRA, TAMU.ONE and REALITY-MAP.
 
-**SUTRA** keeps my coding agent from drowning in tool output. It shrinks what the tools return before the model reads it, and keeps the original in case it is needed again. [code](https://github.com/g0GobliN/sutra) · [live](https://sutra-alive.vercel.app)
+**SUTRA** is a deterministic cost optimizer for coding agents: it shrinks what an agent sends to the model — tool outputs, history, instructions and tool catalogs — by 60–90% on measured workloads, and gives back any removed text on request. It is local, fail-open and open source. [code](https://github.com/g0GobliN/sutra) · [site](https://sutra-alive.vercel.app) · [PyPI](https://pypi.org/project/sutra-agent/)
 
 **TAMU.ONE** is where I keep what I have found about the Gurung side of my family: the language, the stories, the villages. I started it because I was curious. It is free to read and built to last. [tamu.one](https://tamu.one)
 
